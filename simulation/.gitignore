@@ -1,0 +1,38 @@
+# Arquivos de bloqueio do Ansys Electronics Desktop
+*.lock
+*.lck
+
+# Pastas temporárias e de cache geradas durante a simulação
+*.aedtresults/
+*.aedtlib/
+*.tmp/
+*.temp/
+*.ndb/
+*.ads/
+*.st/
+*.grd/
+*.t*
+*.o*
+*.v*
+
+# Resultados e dados de soluções
+*.pjt
+*.results/
+*.hw
+*.sph
+
+# Arquivos de malha e soluções malladas
+*.msh
+*.p
+*.q
+
+# Arquivos de varredura de parâmetros (Optimetrics)
+*.opt
+
+# Diretório de salvamento automático gerado pelo Ansys
+AUTOSAVE/
+*.auto
+
+# Backups de arquivos de projeto individuais
+*.~aedt
+*.~ads

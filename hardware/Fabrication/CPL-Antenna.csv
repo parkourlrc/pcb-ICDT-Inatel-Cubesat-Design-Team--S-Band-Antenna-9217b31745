@@ -1,0 +1,7 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+A1,Antenna,2.4GHz-Antenna,123.75,-92.46,0.0,top
+H1,MountingHole,MountingHole_3.2mm_M3_Pad_Via,160.75,-57.46,0.0,top
+H2,MountingHole,MountingHole_3.2mm_M3_Pad_Via,86.75,-127.46,0.0,top
+H3,MountingHole,MountingHole_3.2mm_M3_Pad_Via,86.75,-57.46,0.0,top
+H4,MountingHole,MountingHole_3.2mm_M3_Pad_Via,160.75,-127.46,0.0,top
+U1,SMA,SMA-TH_BWSMA-KWE-Z001,113.15,-92.46,0.0,bottom

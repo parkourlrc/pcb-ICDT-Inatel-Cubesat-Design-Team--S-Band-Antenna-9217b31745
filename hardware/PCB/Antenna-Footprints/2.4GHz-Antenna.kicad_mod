@@ -1,0 +1,99 @@
+(footprint "2.4GHz-Antenna"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 20 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a8b17da7-eb1c-4462-92ad-abb8aea78242")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "2.4GHz-Antenna"
+		(at 0 21.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "00dc9260-18d8-4566-8aba-acb9bb07d20e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eaf69215-5f1d-40e7-9efc-9093f7743813")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c780c9e0-47d4-4044-ac59-6a3faeb77aa7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 23 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7cd243ab-35aa-4ef6-836f-4c7a48c305a5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd custom
+		(at 0 0)
+		(size 37 37)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.5)
+		(thermal_bridge_angle 90)
+		(options
+			(clearance outline)
+			(anchor circle)
+		)
+		(primitives
+			(gr_poly
+				(pts
+					(xy -18.5 -15.25) (xy -15.25 -18.5) (xy 18.5 -18.5) (xy 18.5 15.25) (xy 15.25 18.5) (xy -18.5 18.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+			(gr_poly
+				(pts
+					(xy -15.25 -18.5) (xy -18.5 -15.25) (xy -18.5 18.5) (xy 15.25 18.5) (xy 18.5 15.25) (xy 18.5 -18.5)
+				)
+				(width 0)
+				(fill yes)
+			)
+		)
+		(uuid "ee1d283b-b1e2-425f-b698-980a945a9209")
+	)
+	(embedded_fonts no)
+)
